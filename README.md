@@ -18,6 +18,7 @@ Images are built via GitHub Actions and pushed to the GitHub Container Registry 
 | [TOBIAS](tools/tobias/) | TF occupancy prediction from ATAC-seq | `ghcr.io/khan-lab/tobias` |
 | [rGREAT](tools/rgreat/) | Genomic region enrichment analysis | `ghcr.io/khan-lab/rgreat` |
 | [HOMER](tools/homer/) | Motif discovery and ChIP-seq analysis | `ghcr.io/khan-lab/homer` |
+| [CRC](tools/crc/) | Core regulatory circuitry mapping from super-enhancers | `ghcr.io/khan-lab/crc` |
 | [TelomereHunter](tools/telomerehunter/) | Telomere content estimation from WGS | `ghcr.io/khan-lab/telomerehunter` |
 | [TelSeq](tools/telseq/) | Telomere length estimation from WGS | `ghcr.io/khan-lab/telseq` |
 | [OncodriveFML](tools/oncodrivefml/) | Positive selection in coding/noncoding somatic mutations | `ghcr.io/khan-lab/oncodrivefml` |
@@ -43,6 +44,7 @@ docker pull ghcr.io/khan-lab/macs3:latest
 docker pull ghcr.io/khan-lab/tobias:latest
 docker pull ghcr.io/khan-lab/rgreat:latest
 docker pull ghcr.io/khan-lab/homer:latest
+docker pull ghcr.io/khan-lab/crc:latest
 docker pull ghcr.io/khan-lab/telomerehunter:latest
 docker pull ghcr.io/khan-lab/telseq:latest
 docker pull ghcr.io/khan-lab/oncodrivefml:latest
